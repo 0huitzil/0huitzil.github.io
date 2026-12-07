@@ -62,8 +62,8 @@ but my head is filled with fun facts from all periods and cultures.
    images="/assets/personal_2.jpeg | /assets/personal_1.jpeg" 
    alts="Me | Also me" %}
 
-In the last couple of years I took up weightlifting, which I enjoy way more than I thought I would. 
-I am also currently training to run my first 11km race. Some of my indoor hobbies include 
+In the last couple of years I took up weightlifting, which has over time become my favourite form of exercise.
+I also ran my first 11km race in November! (Never thought of myself as a runner, but it was super fun!) Some of my indoor hobbies include 
 miniature painting, tabletop games, and videogames that take way too much time to figure out
 (looking at you Path of Exile ¬¬). I wouldn't call myself a photographer, but I really like 
 talking melancholic pictures of landscapes. 
